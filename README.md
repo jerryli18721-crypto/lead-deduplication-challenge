@@ -23,3 +23,4 @@ node deduplicate.js
 
 - `output.json`: deduplicated records
 - `change-log.json`: detailed log of what changed
+# lead-deduplication-challenge
