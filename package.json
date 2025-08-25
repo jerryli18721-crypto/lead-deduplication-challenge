@@ -1,0 +1,12 @@
+{
+  "name": "lead-deduplication-challenge",
+  "version": "1.0.0",
+  "description": "CLI tool to deduplicate leads.json data",
+  "main": "deduplicate.js",
+  "scripts": {
+    "start": "node deduplicate.js"
+  },
+  "type": "module",
+  "author": "",
+  "license": "MIT"
+}
